@@ -17,7 +17,7 @@ Lately, making looks like: mending tech, a bit punk engineering, and always havi
 
 Art (for me) is: a mindset and a lens through which I interrogate and synthesize experiences. I've recently been wandering through works of <span class="pop warm">speculative fiction</span>, <span class="pop blue">magical realism</span>, and <span class="pop green">Africanfuturism</span>.
 
-All things pertaining to my professional career can be found on **[LinkedIn](https://www.linkedin.com/in/amira-sinclair)**. As it develops, this site will offer another vantage point.
+
 
 
 
